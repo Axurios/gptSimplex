@@ -25,7 +25,8 @@ if __name__ == '__main__':
     dataset = load_dataset(
         "Skylion007/openwebtext",
         num_proc=num_proc_load_dataset,
-        download_mode="force_redownload"
+        download_mode="force_redownload",
+        cache_dir="/content/hf_cache"
     )
 
     # owt by default only contains the 'train' split, so create a test split
